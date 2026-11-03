@@ -62,10 +62,13 @@ Code must reproduce the main results: fixed random seeds, a `README` with run in
 
 | Criterion | Weight |
 |---|---|
-| Problem formulation and motivation | 15% |
+| Problem formulation and motivation | 10% |
 | Related work and positioning | 10% |
 | Methodological soundness | 20% |
 | Experimental rigor (baselines, leakage-free validation, statistical comparison) | 20% |
 | Analysis and discussion of results and limitations | 15% |
-| Writing quality and presentation | 10% |
+| Writing quality and presentation | 5% |
 | Reproducibility & experiment tracking | 10% |
+| Venue readiness | 10% |
+
+**Venue readiness:** name a target venue (conference, workshop, or journal) on the first page and follow its template and page limit. The contribution claimed in the abstract and introduction must be supported by your results, and the paper should be submittable after minor revisions. Submitting is encouraged but not required; whether you submit, and whether the paper is accepted, is not graded.

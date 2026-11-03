@@ -6,6 +6,7 @@ Instructor: Dr. Hakan Emekci
 Lectures: Thursdays 08:40–11:40
 Office hours: Thursdays 12:00–13:00 and 16:00–17:00
 Email: hakanemekci@hacettepe.edu.tr
+Web: [yunus.hacettepe.edu.tr/~hakanemekci](https://yunus.hacettepe.edu.tr/~hakanemekci/)
 
 This repository holds the course materials: syllabus, weekly slides and notebooks, homework assignments, and project guidelines. The full syllabus is in [syllabus.md](syllabus.md).
 

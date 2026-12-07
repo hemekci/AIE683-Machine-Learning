@@ -11,7 +11,7 @@ The project is an original research study in machine learning or deep learning, 
 | Presentation | 15% | Week 13 (24 Dec; slides due 23 Dec) | 12-minute talk + 3 minutes Q&A |
 | Final paper & code | 40% | Finals week (date TBA) | 6–8 page paper (PDF) + reproducible code |
 
-Deadlines are 23:59 Turkey time on the date shown. The proposal counts separately (10%); the remaining three components make up the 70% project grade.
+Deadlines are 23:59 Turkey time on the date shown. The proposal counts separately (10%); the remaining three components make up the 70% project grade. The progress report keeps its 15% weight but is graded together with the final paper, at the end of term: the grade reflects both the draft and how the work developed from it.
 
 ## 1. Paper Proposal (2 pages)
 
@@ -45,6 +45,8 @@ Two pages plus references in a conference template (NeurIPS, ICML, or IEEE), sub
 ## 2. Progress Report
 
 A draft of the paper with the introduction, related work, and method written, plus baseline results under a leakage-free validation setup. Include a link to the code repository.
+
+The progress report is graded together with the final paper at the end of term (15% weight unchanged).
 
 ## 3. Presentation
 

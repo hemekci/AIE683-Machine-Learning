@@ -43,7 +43,7 @@ By the end of the course, students will be able to:
 | 10 | Unsupervised learning: PCA, t-SNE/UMAP, clustering, mixture models |
 | 11 | Time series forecasting: lag features, time-based CV, boosting vs. classical baselines |
 | 12 | The ML lifecycle: MLflow Models & Registry, serving, monitoring, drift, anomaly detection, retraining |
-| 13 | Project presentations |
+| 13 | (no new topic; HW4 due 24 Dec) |
 
 ## Assessment
 
@@ -51,7 +51,7 @@ By the end of the course, students will be able to:
 |---|---|---|
 | Paper proposal | 10% | 29 Oct (extended from Week 5) |
 | Homework assignments (4 × 5%) | 20% | Weeks 5, 7, 9, 13 (22 Oct, 12 Nov, 26 Nov, 24 Dec) |
-| Project & research paper | 70% | Progress report Week 10 (3 Dec); presentation Week 13 (24 Dec; slides due 23 Dec); final paper in finals week (date TBA) |
+| Project & research paper | 70% | Progress report Week 10 (3 Dec); final package (paper + code + slides, one .zip) 6 Jan 2027, 23:59; presentations online 7 Jan 2027, 10:00–12:00 ([Google Meet](https://meet.google.com/nbh-erzf-rsd)) |
 
 All deadlines are 23:59 Turkey time on the date shown. There is no written exam. The progress report (15%) is graded together with the final paper at the end of term. See [project/](project/) for the project components and rubric.
 

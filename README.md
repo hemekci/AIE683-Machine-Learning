@@ -26,8 +26,8 @@ This repository holds the course materials: syllabus, weekly slides and notebook
 | 10 | Unsupervised learning: PCA, t-SNE/UMAP, clustering, mixture models | [slides](weeks/week10-unsupervised/) · [PDF](slides-pdf/week10-unsupervised.pdf) | **Progress report** (3 Dec) |
 | 11 | Time series forecasting: lag features, time-based CV, boosting vs. classical baselines | [slides](weeks/week11-time-series/) · [PDF](slides-pdf/week11-time-series.pdf) | HW4 out |
 | 12 | The ML lifecycle: MLflow Models & Registry, serving, monitoring, drift, anomaly detection, retraining | [slides](weeks/week12-ml-lifecycle/) · [PDF](slides-pdf/week12-ml-lifecycle.pdf) |  |
-| 13 | Project presentations |  | HW4 due (24 Dec) · **Presentation** (slides 23 Dec) |
-| Finals | | | **Final paper & code** |
+| 13 | |  | HW4 due (24 Dec) |
+| Finals | Project presentations (online, 7 Jan 2027, 10:00–12:00, [Google Meet](https://meet.google.com/nbh-erzf-rsd)) | | **Final package** (paper + code + slides, one .zip): 6 Jan 2027, 23:59 |
 
 The plan may shift with the pace of the class; changes are announced in class and reflected here.
 

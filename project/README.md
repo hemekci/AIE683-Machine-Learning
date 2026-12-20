@@ -8,8 +8,10 @@ The project is an original research study in machine learning or deep learning, 
 |---|---|---|---|
 | Paper proposal | 10% | 29 Oct (extended from Week 5) | 2-page proposal (PDF) |
 | Progress report | 15% | Week 10 (3 Dec) | Draft paper with preliminary results + code repository |
-| Presentation | 15% | Week 13 (24 Dec; slides due 23 Dec) | 12-minute talk + 3 minutes Q&A |
-| Final paper & code | 40% | Finals week (date TBA) | 6–8 page paper (PDF) + reproducible code |
+| Presentation | 15% | Slides in the final package (6 Jan 2027); talks on **7 Jan 2027, 10:00–12:00**, online ([Google Meet](https://meet.google.com/nbh-erzf-rsd)) | 12-minute talk + 3 minutes Q&A |
+| Final paper & code | 40% | **6 Jan 2027 (Wednesday), 23:59** | 6–8 page paper (PDF) + reproducible code |
+
+**Final package:** paper, code and slides are submitted together as **one .zip** (assignment **FINAL** on the [submission portal](https://yunus.hacettepe.edu.tr/~hakanemekci/submit/)) by **6 January 2027, 23:59**: `paper.pdf`, `code/` (with README and `uv.lock`), `slides.pdf`.
 
 Deadlines are 23:59 Turkey time on the date shown. The proposal counts separately (10%); the remaining three components make up the 70% project grade. The progress report keeps its 15% weight but is graded together with the final paper, at the end of term: the grade reflects both the draft and how the work developed from it.
 
@@ -50,7 +52,7 @@ The progress report is graded together with the final paper at the end of term (
 
 ## 3. Presentation
 
-Motivation, method, main results, and limitations. Slides are due the evening before the presentation.
+Motivation, method, main results, and limitations. Presentations are online on **Thursday 7 January 2027, 10:00–12:00** (Turkey time) on Google Meet: https://meet.google.com/nbh-erzf-rsd. Slides are part of the final package due 6 January, 23:59.
 
 ## 4. Final Paper
 

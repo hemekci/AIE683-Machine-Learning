@@ -7,9 +7,9 @@ The project is an original research study in machine learning or deep learning, 
 | Component | Share of the course grade | Due | Deliverable |
 |---|---|---|---|
 | Paper proposal | 10% | 29 Oct (extended from Week 5) | 2-page proposal (PDF) |
-| Progress report | 15% | Week 10 (3 Dec) | Draft paper with preliminary results + code repository |
-| Presentation | 15% | Slides in the final package (6 Jan 2027); talks on **7 Jan 2027, 10:00–12:00**, online ([Google Meet](https://meet.google.com/nbh-erzf-rsd)) | 5 minutes in total (talk + questions) |
-| Final paper & code | 40% | **6 Jan 2027 (Wednesday), 23:59** | 6–8 page paper (PDF) + reproducible code |
+| Progress report | 10% | Week 10 (3 Dec) | Draft paper with preliminary results + code repository |
+| Presentation | 10% | Slides in the final package (6 Jan 2027); talks on **7 Jan 2027, 10:00–12:00**, online ([Google Meet](https://meet.google.com/nbh-erzf-rsd)) | 5 minutes in total (talk + questions) |
+| Final paper & code | 50% | **6 Jan 2027 (Wednesday), 23:59** | 6–8 page paper (PDF) + reproducible code |
 
 **Final package:** paper, code and slides are submitted together as **one .zip** (assignment **FINAL** on the [submission portal](https://yunus.hacettepe.edu.tr/~hakanemekci/submit/)) by **6 January 2027, 23:59**: `paper.pdf`, `code/` (with README and `uv.lock`), `slides.pdf`.
 
@@ -17,7 +17,7 @@ Deadlines are 23:59 Turkey time on the date shown. The proposal counts separatel
 
 ### Final package rules
 
-- **One .zip, one grade.** The final package receives a single project grade worth **70% of the course grade**, made up of: final paper & code **40%**, presentation **15%**, progress report **15%** (all percentages of the course grade) (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
+- **One .zip, one grade.** The final package receives a single project grade worth **70% of the course grade**, made up of: final paper & code **50%**, presentation **10%**, progress report **10%** (all percentages of the course grade) (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
 - **One submission per pair** (or per student working alone). In a pair, one member uploads the zip on the portal; the first page of the paper lists both names and student numbers. Both members receive the pair's grade. If both upload, the latest upload from the pair is graded.
 - **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
 - **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
@@ -58,13 +58,13 @@ Two pages plus references in a conference template (NeurIPS, ICML, or IEEE), sub
 
 A draft of the paper with the introduction, related work, and method written, plus baseline results under a leakage-free validation setup. Include a link to the code repository.
 
-The progress report is graded together with the final package at the end of term (15% of the single project grade).
+The progress report is graded together with the final package at the end of term (10% of the course grade).
 
 ## 3. Presentation
 
 Motivation, method, main results, and limitations. Each presentation is **5 minutes in total** (talk and questions together); keep to about 4 slides. Presentations are online on **Thursday 7 January 2027, 10:00–12:00** (Turkey time) on Google Meet: https://meet.google.com/nbh-erzf-rsd. Slides are part of the final package due 6 January, 23:59.
 
-### Presentation Rubric (15% of the course grade)
+### Presentation Rubric (10% of the course grade)
 
 | Criterion | Share of the presentation grade |
 |---|---|
@@ -80,7 +80,7 @@ Expected sections: Abstract · Introduction · Related Work · Method · Experim
 
 Code must reproduce the main results: fixed random seeds, a `README` with run instructions, and a lock file (`uv.lock`). All experiments are tracked in MLflow, and every number in the paper's result tables must trace back to a run ID.
 
-## Final Paper Rubric (paper & code: 40% of the course grade)
+## Final Paper Rubric (paper & code: 50% of the course grade)
 
 | Criterion | Share of the paper & code grade |
 |---|---|

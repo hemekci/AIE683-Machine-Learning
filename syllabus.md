@@ -53,7 +53,7 @@ By the end of the course, students will be able to:
 | Homework assignments (4 × 5%) | 20% | Weeks 5, 7, 9, 13 (22 Oct, 12 Nov, 26 Nov, 24 Dec) |
 | Project & research paper | 70% | Progress report Week 10 (3 Dec); final package (paper + code + slides, one .zip) 6 Jan 2027, 23:59; presentations (5 minutes each) online 7 Jan 2027, 10:00–12:00 ([Google Meet](https://meet.google.com/nbh-erzf-rsd)) |
 
-All deadlines are 23:59 Turkey time on the date shown. There is no written exam. The project receives one grade for the final package (paper & code 40, presentation 15, progress report 15); see [project/](project/) for the rules. See [project/](project/) for the project components and rubric.
+All deadlines are 23:59 Turkey time on the date shown. There is no written exam. The project receives one grade for the final package worth 70% of the course grade: paper & code 40%, presentation 15%, progress report 15%; see [project/](project/) for the rules. See [project/](project/) for the project components and rubric.
 
 ## Textbook
 

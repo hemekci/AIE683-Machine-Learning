@@ -4,7 +4,7 @@ The project is an original research study in machine learning or deep learning, 
 
 ## Components
 
-| Component | Weight | Due | Deliverable |
+| Component | Share of the course grade | Due | Deliverable |
 |---|---|---|---|
 | Paper proposal | 10% | 29 Oct (extended from Week 5) | 2-page proposal (PDF) |
 | Progress report | 15% | Week 10 (3 Dec) | Draft paper with preliminary results + code repository |
@@ -17,7 +17,7 @@ Deadlines are 23:59 Turkey time on the date shown. The proposal counts separatel
 
 ### Final package rules
 
-- **One .zip, one grade.** The final package receives a single project grade (70% of the course), built from its contents: final paper & code 40, presentation 15, progress report 15 (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
+- **One .zip, one grade.** The final package receives a single project grade worth **70% of the course grade**, made up of: final paper & code **40%**, presentation **15%**, progress report **15%** (all percentages of the course grade) (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
 - **One submission per pair** (or per student working alone). In a pair, one member uploads the zip on the portal; the first page of the paper lists both names and student numbers. Both members receive the pair's grade. If both upload, the latest upload from the pair is graded.
 - **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
 - **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
@@ -64,9 +64,9 @@ The progress report is graded together with the final package at the end of term
 
 Motivation, method, main results, and limitations. Each presentation is **5 minutes in total** (talk and questions together); keep to about 4 slides. Presentations are online on **Thursday 7 January 2027, 10:00–12:00** (Turkey time) on Google Meet: https://meet.google.com/nbh-erzf-rsd. Slides are part of the final package due 6 January, 23:59.
 
-### Presentation Rubric
+### Presentation Rubric (15% of the course grade)
 
-| Criterion | Weight |
+| Criterion | Share of the presentation grade |
 |---|---|
 | Technical content (question, method, main result) | 40% |
 | Clarity of communication and slides | 40% |
@@ -80,9 +80,9 @@ Expected sections: Abstract · Introduction · Related Work · Method · Experim
 
 Code must reproduce the main results: fixed random seeds, a `README` with run instructions, and a lock file (`uv.lock`). All experiments are tracked in MLflow, and every number in the paper's result tables must trace back to a run ID.
 
-## Final Paper Rubric
+## Final Paper Rubric (paper & code: 40% of the course grade)
 
-| Criterion | Weight |
+| Criterion | Share of the paper & code grade |
 |---|---|
 | Problem formulation and motivation | 10% |
 | Related work and positioning | 10% |

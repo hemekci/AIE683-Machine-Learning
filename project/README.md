@@ -60,6 +60,14 @@ A draft of the paper with the introduction, related work, and method written, pl
 
 The progress report is graded together with the final package at the end of term (10% of the course grade).
 
+### Progress Report Rubric (10% of the course grade)
+
+| Criterion | Share of the progress report grade |
+|---|---|
+| Draft sections written (introduction, related work, method) | 40% |
+| Baseline results under a leakage-free validation setup | 40% |
+| Code repository linked and runnable | 20% |
+
 ## 3. Presentation
 
 Motivation, method, main results, and limitations. Each presentation is **5 minutes in total** (talk and questions together); keep to about 4 slides. Presentations are online on **Thursday 7 January 2027, 10:00–12:00** (Turkey time) on Google Meet: https://meet.google.com/nbh-erzf-rsd. Slides are part of the final package due 6 January, 23:59.

@@ -43,7 +43,7 @@ By the end of the course, students will be able to:
 | 10 | Unsupervised learning: PCA, t-SNE/UMAP, clustering, mixture models |
 | 11 | Time series forecasting: lag features, time-based CV, boosting vs. classical baselines |
 | 12 | The ML lifecycle: MLflow Models & Registry, serving, monitoring, drift, anomaly detection, retraining |
-| 13 | (no new topic; HW4 due 24 Dec) |
+| 13 | No class on 24 Dec; presentations moved to 7 Jan 2027 (HW4 due 24 Dec) |
 
 ## Assessment
 

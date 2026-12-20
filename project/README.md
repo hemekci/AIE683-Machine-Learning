@@ -13,7 +13,17 @@ The project is an original research study in machine learning or deep learning, 
 
 **Final package:** paper, code and slides are submitted together as **one .zip** (assignment **FINAL** on the [submission portal](https://yunus.hacettepe.edu.tr/~hakanemekci/submit/)) by **6 January 2027, 23:59**: `paper.pdf`, `code/` (with README and `uv.lock`), `slides.pdf`.
 
-Deadlines are 23:59 Turkey time on the date shown. The proposal counts separately (10%); the remaining three components make up the 70% project grade. The progress report keeps its 15% weight but is graded together with the final paper, at the end of term: the grade reflects both the draft and how the work developed from it.
+Deadlines are 23:59 Turkey time on the date shown. The proposal counts separately (10%); the remaining three components make up the 70% project grade, which is given as **one grade for the final package** (see the rules below).
+
+### Final package rules
+
+- **One .zip, one grade.** The final package receives a single project grade (70% of the course), built from its contents: final paper & code 40, presentation 15, progress report 15 (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
+- **One submission per pair** (or per student working alone). In a pair, one member uploads the zip on the portal; the first page of the paper lists both names and student numbers. Both members receive the pair's grade. If both upload, the latest upload from the pair is graded.
+- **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
+- **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
+- **Size:** at most 100 MB per zip. Do not include datasets or model weights; give a link and the download/run instructions in the code README.
+- **Presentation time:** 5 minutes in total, including questions. The talk is stopped at 5 minutes; material not presented is not graded. Presentation order is announced before 7 January.
+- **Missing your slot:** a student or pair who does not present on 7 January without a documented excuse (Hacettepe regulations) receives 0 for the presentation part; the paper and code are still graded.
 
 ## 1. Paper Proposal (2 pages)
 
@@ -48,11 +58,19 @@ Two pages plus references in a conference template (NeurIPS, ICML, or IEEE), sub
 
 A draft of the paper with the introduction, related work, and method written, plus baseline results under a leakage-free validation setup. Include a link to the code repository.
 
-The progress report is graded together with the final paper at the end of term (15% weight unchanged).
+The progress report is graded together with the final package at the end of term (15% of the single project grade).
 
 ## 3. Presentation
 
 Motivation, method, main results, and limitations. Each presentation is **5 minutes in total** (talk and questions together); keep to about 4 slides. Presentations are online on **Thursday 7 January 2027, 10:00–12:00** (Turkey time) on Google Meet: https://meet.google.com/nbh-erzf-rsd. Slides are part of the final package due 6 January, 23:59.
+
+### Presentation Rubric
+
+| Criterion | Weight |
+|---|---|
+| Technical content (question, method, main result) | 40% |
+| Clarity of communication and slides | 40% |
+| Keeping to time and answering questions | 20% |
 
 ## 4. Final Paper
 
@@ -71,7 +89,7 @@ Code must reproduce the main results: fixed random seeds, a `README` with run in
 | Methodological soundness | 20% |
 | Experimental rigor (baselines, leakage-free validation, statistical comparison) | 20% |
 | Analysis and discussion of results and limitations | 15% |
-| Writing quality and presentation | 5% |
+| Writing quality and clarity | 5% |
 | Reproducibility & experiment tracking | 10% |
 | Venue readiness | 10% |
 

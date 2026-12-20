@@ -20,7 +20,7 @@ Deadlines are 23:59 Turkey time on the date shown. The proposal counts separatel
 - **One .zip, one grade.** The final package receives a single project grade worth **70% of the course grade**, made up of: final paper & code **50%**, presentation **10%**, progress report **10%** (all percentages of the course grade) (the progress report submitted on 3 Dec is graded together with the package). A missing component scores 0 for its part.
 - **One submission per pair** (or per student working alone). In a pair, one member uploads the zip on the portal; the first page of the paper lists both names and student numbers. Both members receive the pair's grade. If both upload, the latest upload from the pair is graded.
 - **Latest upload counts.** You may re-upload until the deadline; only the newest file is graded.
-- **Late submission:** 10% per day, up to 3 days (the portal closes on 9 Jan 2027, 23:59); not accepted after that.
+- **Sharp deadline:** no late submissions for the final package. The portal closes at 23:59 on 6 January 2027, because the presentations are the next morning.
 - **Size:** at most 100 MB per zip. Do not include datasets or model weights; give a link and the download/run instructions in the code README.
 - **Presentation time:** 5 minutes in total, including questions. The talk is stopped at 5 minutes; material not presented is not graded. Presentation order is announced before 7 January.
 - **Missing your slot:** a student or pair who does not present on 7 January without a documented excuse (Hacettepe regulations) receives 0 for the presentation part; the paper and code are still graded.

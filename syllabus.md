@@ -66,7 +66,7 @@ Supplementary:
 
 ## Policies
 
-- **Late submissions:** 10% per day, up to 3 days; not accepted after that.
+- **Late submissions:** 10% per day, up to 3 days; not accepted after that. Exception: the final package (6 Jan 2027, 23:59) has a sharp deadline with no late submissions.
 - **Academic integrity:** Submitted work is checked for plagiarism. Copied work receives 0 for everyone involved. Cite all external sources.
 - **Use of AI assistants:** Allowed. Each submission must state how AI tools were used; you are responsible for the correctness of everything you submit.
 - **Attendance:** Follows Hacettepe University graduate regulations.
